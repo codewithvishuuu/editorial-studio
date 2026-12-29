@@ -21,10 +21,6 @@ A dark, high-contrast editorial creative studio experience built around oversize
 
 *Statement — the 3D perspective client card deck, captured mid-cycle with left, centre and right cards.*
 
-![Services list with Web design hovered and its large landscape preview visible](docs/screenshots/services-footer.png)
-
-*Services — an active hover state reveals the large landscape preview.*
-
 ## Key Features
 
 - Kinetic `STUDIOSIZE` preloader with a left-to-right expanding wave and upward curtain wipe
@@ -66,8 +62,7 @@ A dark, high-contrast editorial creative studio experience built around oversize
 │   └── screenshots/           # Production screenshots used in this README
 │       ├── hero.png
 │       ├── featured-work.png
-│       ├── statement-deck.png
-│       └── services-footer.png
+│       └── statement-deck.png
 ├── README.md
 └── .gitignore
 ```
