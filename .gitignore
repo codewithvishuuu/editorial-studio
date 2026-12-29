@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Next.js
+frontend/.next/
+frontend/out/
+next-env.d.ts
+*.tsbuildinfo
+frontend/tsconfig.tsbuildinfo
+
+# Environment
+.env*
+!.env.example
+!**/.env.example
+.vercel/
+
+# Misc
+.DS_Store
