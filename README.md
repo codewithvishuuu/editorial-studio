@@ -13,6 +13,10 @@ A dark, high-contrast editorial creative studio experience built around oversize
 
 *Hero — cycling editorial typography paired with a full-bleed showcase reel.*
 
+![Featured work horizontal carousel with Alterscope, Divote, Exat and Hot Type project cards](docs/screenshots/featured-work.png)
+
+*Featured work — a draggable horizontal carousel of sharp-edged editorial cards with arrow navigation.*
+
 ![Statement section with the 3D perspective rotating client card deck](docs/screenshots/statement-deck.png)
 
 *Statement — the 3D perspective client card deck, captured mid-cycle with left, centre and right cards.*
@@ -61,6 +65,7 @@ A dark, high-contrast editorial creative studio experience built around oversize
 ├── docs/
 │   └── screenshots/           # Production screenshots used in this README
 │       ├── hero.png
+│       ├── featured-work.png
 │       ├── statement-deck.png
 │       └── services-footer.png
 ├── README.md
