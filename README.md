@@ -1,54 +1,86 @@
-# Editorial Studio
+# editorial-studio
 
-A dark, high-contrast editorial creative studio experience — a single-page site built around oversized serif typography, kinetic type, and restrained motion.
+A dark, high-contrast editorial creative studio experience built around oversized serif typography, kinetic motion, and restrained interaction.
 
-## Highlights
+## Live Demo & Repo
 
-- **Kinetic preloader** — letter-by-letter wordmark entrance, vertical settle ripple, and a bold expanding exit wave behind an upward curtain wipe.
-- **Editorial hero** — masked headline reveal with a rotating word showcase and timed media slides.
-- **Showreel** — full-bleed video with a custom "Play reel" cursor badge and lightbox.
-- **Featured work** — draggable horizontal gallery of project cards with stills and motion.
-- **Statement / 3D card deck** — a perspective deck of ten solid-colour brand cards cycling through left, centre, and right slots.
-- **Services** — hover-driven list with a floating media preview.
-- **About strip** — drag-scroll gallery with an editorial statement.
-- **Social row** — single hairline row with mouse-following preview cards.
-- **Footer** — edge-to-edge fitted `STUDIOSIZE` wordmark with a three-column meta bar and back-to-top control.
+- **Live Demo:** https://editorial-studio-eight.vercel.app
+- **Repository:** https://github.com/codewithvishuuu/editorial-studio
 
-## Tech stack
+## Screenshots
 
-- Next.js (App Router)
-- React
+![Editorial hero with oversized serif headline and full-bleed showcase reel](docs/screenshots/hero.png)
+
+*Hero — cycling editorial typography paired with a full-bleed showcase reel.*
+
+![Statement section with the 3D perspective rotating client card deck](docs/screenshots/statement-deck.png)
+
+*Statement — the 3D perspective client card deck, captured mid-cycle with left, centre and right cards.*
+
+![Services list with Web design hovered and its large landscape preview visible](docs/screenshots/services-footer.png)
+
+*Services — an active hover state reveals the large landscape preview.*
+
+## Key Features
+
+- Kinetic `STUDIOSIZE` preloader with a left-to-right expanding wave and upward curtain wipe
+- Hero with cycling editorial typography and a full-bleed showcase
+- Showreel with a GSAP magnetic `PLAY REEL` cursor and lightbox modal
+- Sharp-edged draggable Featured Work carousel
+- 3D perspective rotating client card deck (`perspective: 1200px`, `rotateY ±22°`, 10 brand cards)
+- Interactive Services list with large landscape hover previews
+- Social links row with downward-opening landscape hover previews
+- Edge-to-edge `STUDIOSIZE` footer wordmark with Lenis smooth-scroll `Back to top ↑`
+
+## Tech Stack
+
+- Next.js 16 (App Router)
+- React 19
 - TypeScript
 - Tailwind CSS
-- GSAP + ScrollTrigger
-- Lenis smooth scrolling
+- GSAP (ScrollTrigger)
+- Lenis Smooth Scroll
+- Vercel
 
-## Repository structure
+## Project Structure
 
 ```
 .
-├─ frontend/   Next.js application (app, components, hooks, lib, public assets)
-└─ backend/    Reserved for backend services, database schemas, and API integrations
+├── frontend/                  # Next.js 16 App Router application
+│   ├── app/                   # Root layout, page, global styles
+│   ├── components/            # Preloader, Hero, Showreel, Featured Work, Statement, Services, About, Social, Footer
+│   ├── hooks/                 # useReveal, useDragScroll
+│   ├── lib/                   # Lenis controller, asset map, site-ready event
+│   ├── public/assets/         # Images and video used by the site
+│   ├── next.config.ts
+│   ├── tailwind.config.ts
+│   └── package.json
+├── backend/                   # Reserved starter for backend services and API integrations
+│   ├── README.md
+│   └── .env.example
+├── docs/
+│   └── screenshots/           # Production screenshots used in this README
+│       ├── hero.png
+│       ├── statement-deck.png
+│       └── services-footer.png
+├── README.md
+└── .gitignore
 ```
 
-## Getting started
+## Local Development
 
 ```bash
-cd frontend
-npm install
-npm run dev
+cd frontend && npm install && npm run dev
 ```
 
-Then open http://localhost:3000.
+Open http://localhost:3000.
 
-Production build:
+Production build and type check:
 
 ```bash
-cd frontend
-npm run build
-npm run start
+cd frontend && npx tsc --noEmit && npm run build
 ```
 
-## Environment
+## Author
 
-The backend directory is a placeholder for future API and database work. Copy `backend/.env.example` to a local env file when variables are needed; secrets are never committed.
+Vishal Kumar — https://github.com/codewithvishuuu
